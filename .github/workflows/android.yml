@@ -1,0 +1,82 @@
+
+
+
+name: Android CI
+
+pusht
+
+branches:
+
+master
+
+staging
+
+dev
+
+pull request:
+
+branches: [master]
+
+13
+
+build:
+
+15
+
+runs-on: ubuntu-latest
+
+17
+
+steps:
+
+actions/checkout@v2
+
+19
+
+Write permission for Gradlew
+
+21
+
+22
+
+chmod +x ./gradlew
+
+mes set up JDK 1.8
+
+uses: actions/setup-java@vi
+
+23 with:
+
+24
+
+java-version: 1.8
+
+25 name: Build Dev Application
+
+26 run:/gradlew buildDevDebug
+
+Search Marketplace for Act
+
+Featured Actions
+
+Cache
+
+By actions
+
+Cache artifacts like c execution time
+
+Upload a Build Arti By actions
+
+Upload a build artifa
+
+Close Stale Issues By actions
+
+Close issues and pull
+
+Setup Java JDK By actions
+
+Set up a specific ver to the PATH
+
+First interaction By actions
+
+Get
