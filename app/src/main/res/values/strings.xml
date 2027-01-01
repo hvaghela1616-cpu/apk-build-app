@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">AI-BUILD</string>
+    <string name="nav_home">Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_builds">Builds</string>
+    <string name="nav_releases">Releases</string>
+    <string name="cd_app_emblem">AI-BUILD emblem</string>
+    <string name="cd_hero_banner">Cloud Android build pipeline artwork</string>
+    <string name="cd_open_docs">Open workflow and API contract blueprints</string>
+    <string name="cd_copy_text">Copy to clipboard</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh status</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_download_apk">Download APK</string>
+    <string name="cd_install_apk">Install APK</string>
+    <string name="cd_pause_download">Pause download</string>
+    <string name="cd_resume_download">Resume download</string>
+    <string name="cd_share_zip">Export or share ZIP</string>
+    <string name="cd_empty_builds">No builds illustration</string>
+    <string name="cd_empty_releases">No releases illustration</string>
+    <string name="action_continue_github">Continue with GitHub</string>
+    <string name="action_prompt_to_app">Prompt to App</string>
+    <string name="action_upload_zip">Upload ZIP</string>
+    <string name="action_generate_project">Generate Project</string>
+    <string name="action_push_and_build">Push &amp; Build APK</string>
+    <string name="action_export_zip">Export Validated ZIP</string>
+    <string name="action_select_zip">Select Project ZIP</string>
+    <string name="action_blueprints">Blueprints</string>
+    <string name="action_install_now">Install APK</string>
+    <string name="action_open_install_settings">Allow App Installs</string>
+    <string name="channel_downloads_name">APK Downloads</string>
+    <string name="channel_downloads_desc">Shows progress for large APK direct downloads from GitHub Releases.</string>
+</resources>

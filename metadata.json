@@ -1,0 +1,6 @@
+{
+  "name": "AI-BUILD",
+  "description": "Create, validate, and build Android APKs from ZIP uploads or natural-language prompts via GitHub Actions and direct Release downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
